@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi there, I'm Sanket Wani 👋
 
-<!--
-**sanketwani107-arch/sanketwani107-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **IT Engineering Student** at SVKM's Institute of Technology, Dhule  
+🛡️ **Aspiring Cybersecurity Analyst** | Defensive Security (SOC) & Python Automation  
+💻 **Currently Learning:** Computer Networking, Linux Fundamentals, Python Scripting, and DSA  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🚀 Key Repositories
+- 🔐 **[Cybersecurity-Projects](https://github.com):** Python security automation tools, network scanners, and SOC home lab projects.
+- 🧠 **[DSA-Python-Prep](https://github.com):** Topic-wise Data Structures and Algorithms solutions in Python.
+- 🚩 **[CTF-Writeups-And-Notes](https://github.com):** Step-by-step walkthroughs, write-ups, and study notes from TryHackMe, OverTheWire, and picoCTF.
+
+---
+
+#### 🛠️ Tech Stack & Tools
+`Python` • `Linux` • `Git & GitHub` • `Networking (TCP/IP, OSI)` • `Wireshark` • `Nmap`
